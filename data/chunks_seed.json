@@ -1,0 +1,18 @@
+[
+ {"id":"seed-1","url":"https://www.hdfcfund.com/products/equity/flexi-cap-fund","scheme":"flexi_cap","doc_type":"AMC scheme page","fetched_at":"2026-12-06",
+  "text":"HDFC Flexi Cap Fund exit load: an exit load of 1.00% is payable if units are redeemed or switched out within 1 year from the date of allotment. No exit load is payable after 1 year."},
+ {"id":"seed-2","url":"https://www.hdfcfund.com/product-solutions/overview/hdfc-flexi-cap-fund/direct","scheme":"flexi_cap","doc_type":"AMC scheme page","fetched_at":"2026-12-06",
+  "text":"HDFC Flexi Cap Fund product labelling: the risk of the scheme is very high risk, as shown on the scheme riskometer. The riskometer is updated periodically in the monthly portfolio disclosures."},
+ {"id":"seed-3","url":"https://www.hdfcfund.com/product-solutions/overview/hdfc-elss-tax-saver/regular","scheme":"elss","doc_type":"AMC scheme page","fetched_at":"2026-12-06",
+  "text":"HDFC ELSS Tax Saver comes with a statutory lock-in period of three years. It lets individuals and HUFs claim a deduction from gross total income of up to Rs 1.5 lakh under Section 80C of the Income Tax Act 1961 for ELSS investments."},
+ {"id":"seed-4","url":"https://www.hdfcfund.com/product-solutions/overview/hdfc-large-and-mid-cap-fund/regular","scheme":"large_mid","doc_type":"AMC scheme page","fetched_at":"2026-12-06",
+  "text":"HDFC Large and Mid Cap Fund is an open ended equity scheme investing in both large cap and mid cap stocks. Its benchmark is the NIFTY Large Midcap 250 TRI. The scheme was renamed HDFC Large & Mid Cap Fund with effect from 26 August 2026."},
+ {"id":"seed-5","url":"https://www.hdfcfund.com/explore/mutual-funds/hdfc-large-and-mid-cap-fund/regular","scheme":"large_mid","doc_type":"AMC scheme page","fetched_at":"2026-12-06",
+  "text":"HDFC Large and Mid Cap Fund exit load: an exit load of 1.00% is payable if units are redeemed or switched out within 1 year from the date of allotment."},
+ {"id":"seed-6","url":"https://www.hdfcfund.com/learn/blog/how-get-capital-gain-statement-mutual-fund-schemes-india","scheme":"general","doc_type":"AMC investor education","fetched_at":"2026-12-06",
+  "text":"A capital gains statement can be downloaded from the websites of the registrars CAMS or KFintech using your PAN and registered email ID. Most registrars and platforms provide the statement free of cost. A consolidated account statement in capital gains format is also accepted for tax filing."},
+ {"id":"seed-7","url":"https://www.hdfcfund.com/investor-services/request-statement","scheme":"general","doc_type":"AMC services","fetched_at":"2026-12-06",
+  "text":"HDFC Mutual Fund's request statement page lets investors request an account statement, dividend statement, exit load statement, capital gains statement, consolidated account statement and consolidated realized gains statement."},
+ {"id":"seed-8","url":"https://www.mutualfundssahihai.com/en/glossary?page=1","scheme":"general","doc_type":"AMFI investor education","fetched_at":"2026-12-06",
+  "text":"Exit load is a charge applied on redemption within a stipulated period. Total expense ratio is the cost of running a scheme as a percentage of daily net assets. Expense ratio and exit load are disclosed in the scheme documents."}
+]
